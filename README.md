@@ -1,2 +1,2 @@
-# Material-de-estudio-
-Material 1 daw y itk
+
+Material 1 de programación daw  y itk  (Fol).
